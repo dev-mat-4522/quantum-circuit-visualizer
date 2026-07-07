@@ -2,7 +2,7 @@
 
 An interactive, educational quantum computing workbench. Build circuits gate-by-gate, simulate them on a local Qiskit Aer statevector simulator, and explore the resulting quantum state through multiple real-time visualizations. Ships three one-click algorithm presets and a KaTeX-rendered textbook-style Rulebook.
 
-**Live demo:** https://deployment-ready-project.vercel.app
+**Live demo:** https://v0-quantum-circuit-visualizer-v1.vercel.app/
 
 ---
 
