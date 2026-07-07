@@ -1,0 +1,12 @@
+{
+  "name": "quantum-circuit-visualizer",
+  "private": true,
+  "packageManager": "pnpm@10.34.3",
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail=false -n frontend,backend -c cyan,yellow \"cd frontend && pnpm dev\" \"cd backend && uv run uvicorn main:app --port 8000 --reload\"",
+    "build": "pnpm --filter frontend build"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}
